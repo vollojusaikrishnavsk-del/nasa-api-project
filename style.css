@@ -1,0 +1,295 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+
+    
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    background-image: url(./download.jpg);
+    background-position: center;
+    background-size: cover;
+   
+    background-repeat: no-repeat;
+
+    
+    
+}
+::-webkit-scrollbar{
+    display: none;
+}
+#root{
+    height: 100%;
+    width: 100%;
+}
+
+.home-section{
+    height: 100%; ;
+    width: 100% ;
+    /* background-color: black ; */
+    color: white;
+    overflow-y: scroll;
+
+
+}
+.home-section nav{
+    height: 60px;
+    width: 100%;
+    background-color: black;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    font-size: 20px;
+    font-weight: 700;
+    gap: 50px;
+    position: sticky;
+    top: 0;
+    left: 0;
+    padding: 0 50px;
+
+}
+.home-section nav a{
+    text-decoration: none;
+    color: yellow;
+}
+.form-container{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: #000; */
+    position: relative;
+    z-index: 1;
+}
+.form-container>form{
+    /* height: 50%; */
+    width: 450px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 15px 2px #0005;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    position: relative;
+    background-color:white;
+    /* backdrop-filter: blur(10px); */
+}
+.input-container:not(.input-container:first-child){
+    width: 100%;
+    height: 40px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    border: 2px solid #000;
+    border-radius: 5px;
+    padding: 8px;
+}
+.input-container:first-child{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+}
+.input-container>input{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+    padding: 0px 5px;
+    outline: none;
+}
+.button-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 40px;
+}
+.button-container>button{
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 15px;
+}
+.star{
+    height:3px;
+    width: 3px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 1px white;
+    position: fixed;
+    z-index: 1;
+    pointer-events: none;
+    /* top: 10px;
+    left: 10px; */
+    animation: blink 1s infinite linear;
+}
+@keyframes blink{
+    0%{
+        transform: scale(1);
+        opacity: 1;
+        box-shadow: 0px 0px 10px 1px white;
+    }100%{
+        transform: scale(2);
+        opacity: 0;
+        box-shadow: 0px 0px 20px 1px white;
+    }
+}
+.fallingEffect{
+    height: 50px;
+    width: 50px;
+    font-size: 32px;
+    position: fixed;
+    z-index: 20;
+    animation: falling 1s infinite linear;
+}
+@keyframes falling{
+    0%{
+        transform: translateY(0) scale(1);
+        opacity: 1;
+    }100%{
+        transform: translateY(300px) scale(2);
+        opacity: 0;
+    }
+}
+
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+    background-color: #000;
+    min-height: 100vh;
+}
+.search-box {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    
+}
+#searchForm {
+    display: flex;
+    border: 2px solid white;
+    outline:2px solid white;
+    border-radius: 25px; 
+    overflow: hidden;
+}
+.search-param::placeholder{
+    color: #000;
+}
+.search-param {
+    flex: 1; 
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    outline: none;
+    background-color: #777;
+}
+
+button[type="submit"] {
+    background-color:white;
+    color: white;
+    border: none;
+    padding: 0 25px;
+    cursor: pointer;
+    font-size: 18px;
+}
+button[type="submit"] i{
+    color: #000;
+    font-size: 18px;
+}
+button[type="submit"]:hover {
+    background-color:#000;
+}
+button[type="submit"]:hover i{
+    color: white;
+    font-size: 18px;
+}
+.home-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #000;
+    height: 100vh;
+    overflow: hidden;
+    padding-top: 20px;
+}
+
+.search-box {
+    width: 100%;
+    max-width: 600px;
+    padding: 10px 20px;
+    flex-shrink: 0;
+}
+
+.images-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 30px;
+    width: 100%;
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.images-container::-webkit-scrollbar {
+    display: block;
+    width: 8px;
+}
+
+.images-container::-webkit-scrollbar-thumb {
+    background-color: #555;
+    border-radius: 4px;
+}
+
+.images-container > div {
+    position: relative;
+    height: 200px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.images-container > div:hover {
+    transform: scale(1.05);
+    z-index: 5;
+}
+
+.images-container > div > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.images-container > div > h3 {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    max-height: 100%;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    font-size: 13px;
+    font-weight: normal;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease-in-out;
+    overflow-y: auto;
+}
+
+.images-container > div:hover > h3 {
+    opacity: 1;
+    transform: translateY(0);
+}
